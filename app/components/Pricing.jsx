@@ -15,7 +15,7 @@ export default function Pricing() {
           <div className="offer-ribbon" role="note">
             <span className="offer-ribbon__spark" aria-hidden="true">&#10022;</span>
             <span className="offer-ribbon__text">
-              <strong>Inaugural offer</strong> &middot; 11%&ndash;33% off &middot; limited period
+              <strong>Inaugural offer</strong> &middot; 33% off annual plan &middot; limited period
             </span>
           </div>
         </div>
@@ -23,17 +23,13 @@ export default function Pricing() {
         <div className="plans plans--two">
           {/* Half-yearly - Value offer */}
           <div className="plan reveal">
-            <span className="p-offer">Value offer &middot; 11% off</span>
             <div className="p-name">Half-yearly</div>
-            <div className="p-orig">
-              <span className="p-strike">&#8377;4,500</span>
-            </div>
             <div className="p-price">
-              <span className="amt">&#8377;4,000</span>
+              <span className="amt">&#8377;4,500</span>
               <span className="per">/ 6 months</span>
             </div>
             <div className="p-gst">+ 18% GST</div>
-            <div className="p-day">&asymp; &#8377;22 a day</div>
+            <div className="p-day">&asymp; &#8377;25 a day</div>
             <div className="p-note">One-time option only &middot; renews on the yearly plan thereafter, at the applicable billing rate.</div>
             <div className="p-spacer"></div>
             <a href="/#waitlist" className="btn btn--ghost btn--lg">
@@ -55,6 +51,7 @@ export default function Pricing() {
               <span className="amt">&#8377;6,000</span>
               <span className="per">/ year</span>
             </div>
+            <div className="p-store-limit">Special pricing only for the first 100 stores</div>
             <div className="p-gst">+ 18% GST</div>
             <div className="p-day">&asymp; &#8377;16 a day</div>
             <div className="p-note">A full year of the toolkit at the inaugural rate. Lock it in before the offer disappears.</div>

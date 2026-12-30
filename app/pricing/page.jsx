@@ -6,7 +6,7 @@ import Footer from "../components/Footer";
 export const metadata = {
   title: "Pricing - Fulcrum",
   description:
-    "One toolkit, your billing rhythm. Every Fulcrum plan includes the full toolkit - the longer you commit, the less you pay. The yearly plan works out to about ₹10 a day.",
+    "One toolkit, your billing rhythm. Choose the half-yearly plan or special inaugural yearly pricing for the first 100 stores.",
 };
 
 export default function PricingPage() {

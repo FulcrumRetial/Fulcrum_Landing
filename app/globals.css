@@ -1097,6 +1097,13 @@ em {
   font-variant-numeric: tabular-nums lining-nums;
 }
 .plan .p-price .per { font: 400 14px var(--font-body); color: var(--ink-muted); }
+.plan .p-store-limit {
+  align-self: flex-start;
+  margin: -2px 0 12px;
+  color: var(--lime);
+  font: 700 12px var(--font-body);
+  letter-spacing: .02em;
+}
 .plan .p-was { display: flex; align-items: center; gap: 10px; min-height: 24px; margin-bottom: 12px; }
 .plan .p-strike {
   font: 500 15px var(--font-body); color: var(--ink-muted);
