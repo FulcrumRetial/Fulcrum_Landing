@@ -46,6 +46,7 @@ export default function PrivacyPage() {
             </p>
             <div className="legal-switch" role="group" aria-label="Legal documents">
               <a href="/terms">Terms &amp; Conditions</a>
+              <a href="/rewards-terms">Rewards Terms</a>
               <a href="/privacy" aria-current="page">
                 Privacy Policy
               </a>
@@ -57,7 +58,7 @@ export default function PrivacyPage() {
           <div className="container">
             <div className="legal-section">
               <h2>
-                <span className="step" aria-hidden="true">1.</span> Introduction
+                <span className="legal-num" aria-hidden="true">1.</span> Introduction
               </h2>
               <p>
                 Fulcrum Retail Solutions (&ldquo;Fulcrum&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;)
@@ -75,7 +76,7 @@ export default function PrivacyPage() {
 
             <div className="legal-section">
               <h2>
-                <span className="step" aria-hidden="true">2.</span> Information we collect
+                <span className="legal-num" aria-hidden="true">2.</span> Information we collect
               </h2>
               <ul className="legal-list">
                 <li>
@@ -92,7 +93,7 @@ export default function PrivacyPage() {
 
             <div className="legal-section">
               <h2>
-                <span className="step" aria-hidden="true">3.</span> Purpose of collection &mdash; why we
+                <span className="legal-num" aria-hidden="true">3.</span> Purpose of collection &mdash; why we
                 are a VRM
               </h2>
               <ul className="legal-list">
@@ -112,7 +113,7 @@ export default function PrivacyPage() {
 
             <div className="legal-section">
               <h2>
-                <span className="step" aria-hidden="true">4.</span> Legal basis (DPDP Act 2023 &amp;
+                <span className="legal-num" aria-hidden="true">4.</span> Legal basis (DPDP Act 2023 &amp;
                 GDPR)
               </h2>
               <p>We process your data based on:</p>
@@ -125,7 +126,7 @@ export default function PrivacyPage() {
 
             <div className="legal-section">
               <h2>
-                <span className="step" aria-hidden="true">5.</span> Data sharing
+                <span className="legal-num" aria-hidden="true">5.</span> Data sharing
               </h2>
               <p>
                 We do <b>not</b> sell your Personally Identifiable Information. We do <b>not</b> share
@@ -140,7 +141,7 @@ export default function PrivacyPage() {
 
             <div className="legal-section">
               <h2>
-                <span className="step" aria-hidden="true">6.</span> Data retention
+                <span className="legal-num" aria-hidden="true">6.</span> Data retention
               </h2>
               <p>
                 We retain your data for 90&nbsp;days from your last transaction or interaction, or until
@@ -151,7 +152,7 @@ export default function PrivacyPage() {
 
             <div className="legal-section" id="your-rights">
               <h2>
-                <span className="step" aria-hidden="true">7.</span> Your rights
+                <span className="legal-num" aria-hidden="true">7.</span> Your rights
               </h2>
               <p>You have the right to:</p>
               <ul className="legal-list">
@@ -166,7 +167,7 @@ export default function PrivacyPage() {
 
             <div className="legal-section">
               <h2>
-                <span className="step" aria-hidden="true">8.</span> Data security
+                <span className="legal-num" aria-hidden="true">8.</span> Data security
               </h2>
               <p>
                 We implement reasonable security practices including encryption in transit, access
@@ -176,7 +177,7 @@ export default function PrivacyPage() {
 
             <div className="legal-section">
               <h2>
-                <span className="step" aria-hidden="true">9.</span> Grievance Officer (required under
+                <span className="legal-num" aria-hidden="true">9.</span> Grievance Officer (required under
                 DPDP Act)
               </h2>
               <div className="legal-note">
@@ -195,7 +196,7 @@ export default function PrivacyPage() {
 
             <div className="legal-section">
               <h2>
-                <span className="step" aria-hidden="true">10.</span> Changes to policy
+                <span className="legal-num" aria-hidden="true">10.</span> Changes to policy
               </h2>
               <p>We will notify you of material changes via the App.</p>
             </div>

@@ -96,7 +96,7 @@ export default function StoryHero() {
               <g className="v3-hero-chip">
                 <rect x="252" y="70" width="106" height="42" rx="21" fill="var(--lime)" />
                 <text x="305" y="98" textAnchor="middle" fill="var(--on-accent)" style={{ font: "700 20px var(--font-body)" }}>
-                  +50 pts
+                  +100 pts
                 </text>
               </g>
 

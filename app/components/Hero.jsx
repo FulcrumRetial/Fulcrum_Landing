@@ -88,8 +88,8 @@ export default function Hero({ v2 = false }) {
                   </div>
                   <div className="p-rewards">
                     <div className="label">Your rewards</div>
-                    <div className="num">240 points</div>
-                    <div className="hint">You&rsquo;re 60 points from a reward</div>
+                    <div className="num">8,000 points</div>
+                    <div className="hint">You&rsquo;re 2,000 points from a reward</div>
                   </div>
                 </div>
               </div>

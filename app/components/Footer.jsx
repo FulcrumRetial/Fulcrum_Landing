@@ -38,6 +38,7 @@ export default function Footer({ v2 = false }) {
             <div className="links">
               <a href="/privacy">Privacy Policy</a>
               <a href="/terms">Terms &amp; Conditions</a>
+              <a href="/rewards-terms">Rewards Terms</a>
               <a href="/privacy#your-rights">Data Policy</a>
             </div>
           </div>

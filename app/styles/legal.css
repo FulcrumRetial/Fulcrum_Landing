@@ -29,7 +29,7 @@
 .legal-meta .legal-meta-key { color: var(--forest); font-weight: 600; }
 .legal-hero .lead { margin-top: 22px; max-width: 60ch; }
 
-/* Cross-links between the two documents */
+/* Cross-links between the legal documents */
 .legal-switch {
   display: inline-flex; gap: 6px; padding: 5px;
   margin-top: 30px;
@@ -58,7 +58,7 @@
   margin: 0 0 18px;
   scroll-margin-top: 96px;
 }
-.legal-section .step {
+.legal-section .legal-num {
   display: inline-block; margin-right: 10px;
   color: var(--coral); font-variant-numeric: tabular-nums;
 }
@@ -83,6 +83,7 @@
   width: 7px; height: 7px; border-radius: 2px;
   background: var(--lime);
 }
+.legal-list .legal-list { margin: 12px 0 0; }
 .legal-list li b, .legal-section p b { font-weight: 600; }
 
 /* Callout / contact box */

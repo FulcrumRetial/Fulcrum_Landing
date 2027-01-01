@@ -149,7 +149,7 @@ export default function VisualHero() {
                   fill="var(--on-accent)"
                   style={{ font: "700 15px var(--font-body)" }}
                 >
-                  +50
+                  +100
                 </text>
                 <rect x="354" y="316" width="60" height="7" rx="3.5" fill="var(--divider)" />
                 <rect x="354" y="330" width="40" height="7" rx="3.5" fill="var(--divider)" />

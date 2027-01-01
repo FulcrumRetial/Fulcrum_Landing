@@ -44,6 +44,7 @@ export default function TermsPage() {
               <a href="/terms" aria-current="page">
                 Terms &amp; Conditions
               </a>
+              <a href="/rewards-terms">Rewards Terms</a>
               <a href="/privacy">Privacy Policy</a>
             </div>
           </div>
@@ -104,10 +105,11 @@ export default function TermsPage() {
             </div>
 
             <div className="legal-section">
-              <h2>Fulcrum Rewards Program</h2>
+              <h2>Fulcrum Rewards Programme</h2>
               <p>
-                The terms and conditions for the Fulcrum Rewards Program also follow the Loyalty Program
-                Terms and Conditions.
+                Your participation in the Fulcrum Rewards Programme, including how points and cash credits
+                are earned, redeemed, and expire, is also governed by the{" "}
+                <a href="/rewards-terms">Fulcrum Rewards Programme Terms &amp; Conditions</a>.
               </p>
             </div>
 

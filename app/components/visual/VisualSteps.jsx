@@ -89,7 +89,7 @@ export default function VisualSteps() {
                 <g className="v2-float">
                   <rect x="118" y="8" width="86" height="34" rx="17" fill="var(--coral)" />
                   <text x="161" y="31" textAnchor="middle" fill="var(--cream)" style={{ font: "700 16px var(--font-body)" }}>
-                    +50 pts
+                    +100 pts
                   </text>
                 </g>
               </svg>

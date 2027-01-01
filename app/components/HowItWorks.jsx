@@ -43,7 +43,7 @@ export default function HowItWorks() {
                   <span style={{ background: "var(--lime)" }}></span><span style={{ background: "var(--lime)" }}></span><span></span><span style={{ background: "var(--lime)" }}></span>
                   <span></span><span style={{ background: "var(--lime)" }}></span><span style={{ background: "var(--lime)" }}></span><span></span>
                 </div>
-                <div className="pts-added"><span className="check">✓</span> +50 pts added</div>
+                <div className="pts-added"><span className="check">✓</span> +100 pts added</div>
                 <div className="pts-to">to Sarah M.</div>
               </div>
             </div>

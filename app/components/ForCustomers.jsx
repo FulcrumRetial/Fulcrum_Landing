@@ -150,21 +150,21 @@ export default function ForCustomers({ v2 = false }) {
 
           {/* CUSTOMER APP */}
           <div className="app-panel" data-app="customer" id="panel-customer" role="tabpanel" aria-labelledby="tab-customer" hidden>
-            <div className="reward-phone" role="img" aria-label="Fulcrum customer rewards screen with 240 points">
+            <div className="reward-phone" role="img" aria-label="Fulcrum customer app welcome screen with 700 points credited">
               <div className="screen">
                 <img className="phone-shot" src="/assets/fulcrum-customer.png" alt="" />
                 <div className="title">Your rewards</div>
                 <div className="sub">Priya · pin 560001</div>
                 <div className="reward-balance">
                   <div className="label">Points balance</div>
-                  <div className="num">240</div>
+                  <div className="num">8,000</div>
                   <div className="track"><i></i></div>
-                  <div className="hint">60 points from a ₹100 voucher</div>
+                  <div className="hint">2,000 points from a ₹100 voucher</div>
                 </div>
                 <div className="reward-list-label">Redeem for</div>
                 <div className="stack-8" style={{ gap: "8px" }}>
-                  <div className="reward-item"><span className="label">₹100 gift voucher</span><span className="pts">300 pts</span></div>
-                  <div className="reward-item"><span className="label">₹250 gift voucher</span><span className="pts">700 pts</span></div>
+                  <div className="reward-item"><span className="label">₹100 voucher</span><span className="pts">10,000 pts</span></div>
+                  <div className="reward-item"><span className="label">₹250 voucher</span><span className="pts">25,000 pts</span></div>
                 </div>
               </div>
             </div>

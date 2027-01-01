@@ -93,15 +93,15 @@ export default function StoryStrip() {
           </Panel>
 
           {/* 4 - points land */}
-          <Panel n={4} cap="+50 points." bg="var(--cream)">
+          <Panel n={4} cap="+100 points." bg="var(--cream)">
             <circle cx="180" cy="106" r="78" fill="var(--sage)" />
             <Person x={72} y={196} s={1.05} accent="var(--coral)" />
 
             <Phone x={140} y={40} w={92} h={152}>
               <rect x="16" y="20" width="46" height="7" rx="3.5" fill="var(--divider)" />
               <rect x="16" y="40" width="60" height="44" rx="12" fill="var(--lime)" />
-              <text x="46" y="70" textAnchor="middle" fill="var(--on-accent)" style={{ font: "700 24px var(--font-body)" }}>
-                +50
+              <text x="46" y="70" textAnchor="middle" fill="var(--on-accent)" style={{ font: "700 21px var(--font-body)" }}>
+                +100
               </text>
               <rect x="16" y="96" width="60" height="8" rx="4" fill="var(--divider)" />
               <rect x="16" y="112" width="40" height="8" rx="4" fill="var(--divider)" />
